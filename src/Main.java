@@ -247,7 +247,7 @@ public class Main {
     }
 
 
-    // método genérico para ler CSV e converter para objetos usando um conversor
+    // Leitura de CSV genérica
     public static <T> List<T> lerCSV(
             String linkCSV,
             Function<String[], T> conversor
